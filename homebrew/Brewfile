@@ -26,6 +26,8 @@ brew "ripgrep"
 brew "actionlint"
 brew "yt-dlp"
 brew "azure-cli"
+brew "copilot-cli"
+
 cask "mitmproxy"
 cask "bitwarden"
 cask "caffeine"
