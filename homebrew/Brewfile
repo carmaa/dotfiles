@@ -27,6 +27,7 @@ brew "actionlint"
 brew "yt-dlp"
 brew "azure-cli"
 brew "copilot-cli"
+brew "opencode"
 
 cask "mitmproxy"
 cask "bitwarden"
